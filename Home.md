@@ -18,11 +18,11 @@ Track changes, investigate what happened, and roll back exactly what you need, w
 
 | You ask                            | Tracel answers                                               |
 |------------------------------------|--------------------------------------------------------------|
-| "Who broke this?"                  | [Inspector and lookup]() — click a block or run a search     |
-| "Put it back"                      | [Rollback]() — scoped by player, time, radius, block, action |
-| "Wrong player. Put that back"      | [Rollback undo]() — undo your rollback                       |
-| "What has this person been up to?" | [Player]() — blocks, items, chat, joins, deaths, hotspots    |
-| "We used CoreProtect before"       | [Migration]() — check about how to migrate your database     |
+| "Who broke this?"                  | [Inspector and lookup]() — click a block with the inspector to see its full history, or run a search to find who changed an area, when, and how     |
+| "Put it back"                      | [Rollback]() — restore what was changed, narrowed by player, time, radius, block type, or action, so you only undo what you need to |
+| "Wrong player. Put that back"      | [Rollback undo]() — cancel your last rollback and return the world to how it was before                       |
+| "What has this person been up to?" | [Player]() — one report with their block changes, items, chat, joins, deaths, and hotspots, including offline players    |
+| "We used CoreProtect before"       | [Migration]() — import your CoreProtect history so it stays searchable next to what Tracel recorded     |
 
 # What it records
 
