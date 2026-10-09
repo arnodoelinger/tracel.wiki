@@ -18,11 +18,11 @@ Track changes, investigate what happened, and roll back exactly what you need, w
 
 | You ask                            | Tracel answers                                               |
 |------------------------------------|--------------------------------------------------------------|
-| "Who broke this?"                  | [Inspector and lookup]() — click a block with the inspector to see its full history, or run a search to find who changed an area, when, and how     |
-| "Put it back"                      | [Rollback]() — restore what was changed, narrowed by player, time, radius, block type, or action, so you only undo what you need to |
-| "Wrong player. Put that back"      | [Rollback undo]() — cancel your last rollback and return the world to how it was before                       |
-| "What has this person been up to?" | [Player]() — one report with their block changes, items, chat, joins, deaths, and hotspots, including offline players    |
-| "We used CoreProtect before"       | [Migration]() — import your CoreProtect history so it stays searchable next to what Tracel recorded     |
+| "Who broke this?"                  | [Inspector and lookup](https://github.com/arnodoelinger/tracel/wiki/%C2%A72.-Features#22-looking-things-up) — click a block with the inspector to see its full history, or run a search to find who changed an area, when, and how     |
+| "Put it back"                      | [Rollback](https://github.com/arnodoelinger/tracel/wiki/%C2%A72.-Features#23-rollback) — restore what was changed, narrowed by player, time, radius, block type, or action, so you only undo what you need to |
+| "Wrong player. Put that back"      | [Rollback undo](https://github.com/arnodoelinger/tracel/wiki/%C2%A72.-Features#23-rollback) — cancel your last rollback and return the world to how it was before                       |
+| "What has this person been up to?" | [Player](https://github.com/arnodoelinger/tracel/wiki/%C2%A72.-Features#224-player) — one report with their block changes, items, chat, joins, deaths, and hotspots, including offline players    |
+| "We used CoreProtect before"       | [Migration](https://github.com/arnodoelinger/tracel/wiki/%C2%A72.-Features#253-migration) — import your CoreProtect history so it stays searchable next to what Tracel recorded     |
 
 # What it records
 
@@ -32,4 +32,4 @@ Track changes, investigate what happened, and roll back exactly what you need, w
 - Events — chat, commands, joins and leaves, deaths, projectiles
 - WorldEdit / FastAsyncWorldEdit edits, if either is installed
 
-Each kind can be switched off in the [config]().
+Each kind can be switched off in the [config](https://github.com/arnodoelinger/tracel/wiki/%C2%A73.-Configuration#31-plugin-configuration).
