@@ -1,4 +1,4 @@
-# Tracelhttps://github.com/arnodoelinger/tracel/wiki/_new
+# Tracel
 
 Welcome to the Tracel wiki!
 
