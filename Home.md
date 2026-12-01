@@ -19,6 +19,7 @@ Track changes, investigate what happened, and roll back exactly what you need, w
 | You ask                            | Tracel answers                                               |
 |------------------------------------|--------------------------------------------------------------|
 | "Who broke this?"                  | [Inspector and lookup](https://github.com/arnodoelinger/tracel/wiki/%C2%A72.-Features#22-looking-things-up) — click a block with the inspector to see its full history, or run a search to find who changed an area, when, and how     |
+| "How did this look yesterday?"     | [Scrub](https://github.com/arnodoelinger/tracel/wiki/%C2%A72.-Features#225-scrub) — scroll the mouse wheel and the blocks around you go back and forth through their history                                                    |
 | "Put it back"                      | [Rollback](https://github.com/arnodoelinger/tracel/wiki/%C2%A72.-Features#23-rollback) — restore what was changed, narrowed by player, time, radius, block type, or action, so you only undo what you need to |
 | "Wrong player. Put that back"      | [Rollback undo](https://github.com/arnodoelinger/tracel/wiki/%C2%A72.-Features#23-rollback) — cancel your last rollback and return the world to how it was before                       |
 | "What has this person been up to?" | [Player](https://github.com/arnodoelinger/tracel/wiki/%C2%A72.-Features#224-player) — one report with their block changes, items, chat, joins, deaths, and hotspots, including offline players    |
@@ -29,7 +30,9 @@ Track changes, investigate what happened, and roll back exactly what you need, w
 - Blocks — placing, breaking, explosions, fluids, fire, growth, redstone-driven moves, and the many small things Minecraft does on its own
 - Items and containers — who took, put, dropped, crafted or lost what, and what a chest held at any moment
 - Entities — spawns, kills, item frames, armor stands, leashes, vehicles, and damage dealt
-- Events — chat, commands, joins and leaves, deaths, projectiles
+- Events — chat, commands, joins and leaves, deaths, projectiles, teleports, trades, and more
 - WorldEdit / FastAsyncWorldEdit edits, if either is installed
+- Block changes the server never reported — other plugins, datapacks, command blocks are noticed
+- Blocks changed before Tracel was installed, found when someone looks at the area
 
 Each kind can be switched off in the [config](https://github.com/arnodoelinger/tracel/wiki/%C2%A73.-Configuration#31-plugin-configuration).
